@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galería - Infill</title>
+
+  <!-- Archivo CSS principal -->
+  <link rel="stylesheet" href="galeria.css" />
+
+  <!-- Archivo JavaScript externo -->
+  <script src="Programacion.js"></script>
+  
+  <!-- Preconexión a Google Fonts para mejorar tiempos de carga -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Fuente principal utilizada -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Metadatos SEO -->
+  <meta name="keywords" content="galeria de impresión 3D, prototipos realizados, Infill">
+  <meta name="description" content="Infill ofrece servicios de impresión 3D personalizados en materiales de calidad. Creamos piezas únicas y prácticas.">
+  <meta name="robots" content="galeria, follow">
+    <style>
+    /* --- Animación del logo al cargar --- */
+    @keyframes girarLogo {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(720deg); }
+    }
+
+    .logo {
+      animation: girarLogo 1s ease-in-out;
+      animation-fill-mode: forwards; /* mantiene el estado final */
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <nav class="navbar">
+    <picture>
+      <img src="index.imagenes/infill.png" alt="Logo Infill" class="logo" loading="lazy">
+    </picture>
+
+    <!-- Menú principal con enlaces a las secciones del sitio -->
+    <ul class="nav-links">
+      <li><a href="index.html" title="Volver a la página de inicio">Inicio</a></li>
+      <li><a href="galeria.html" class="active">Galería</a></li>
+      <li><a href="servicios.html" title="Explorar los servicios de impresión 3D disponibles">Servicios</a></li>
+      <li><a href="contacto.html" title="Ir a la página de contacto para realizar consultas o presupuestos">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!--Contenido principal de la galería -->
+  <main class="galeria">
+
+    <!-- Introducción -->
+    <section class="intro">
+      <picture>
+        <img src="index.imagenes/doble_i.png" alt="Logo Infill grande" class="inicial-logo" loading="lazy">
+      </picture>
+      <div class="intro-texto">
+        <h1>Diseños personalizados enviados a usuarios</h1>
+      </div>
+    </section>
+    
+    <!-- Producto: Pistachera -->
+    <div class="bloque pistachera">
+      <div class="imagenes">
+        <picture><img src="index.imagenes/pistachera.jpeg" alt="Pistachera cerrada" loading="lazy"></picture>
+        <picture><img src="index.imagenes/pistachera2.jpeg" alt="Pistachera abierta" loading="lazy"></picture>
+      </div>
+      <div class="info">
+        <h3>PISTACHERA</h3>
+        <p>Recipiente para guardar snacks con compartimento especial para residuos e inscripción personalizada.</p>
+      </div>
+    </div>
+    
+    <!-- Producto: Regadera -->
+    <div class="bloque">
+      <picture><img src="index.imagenes/regadera_dibujo.png" alt="Regadera dibujo" loading="lazy"></picture>
+      <div class="info">
+        <picture><img src="index.imagenes/regadera.jpeg" alt="Regadera" loading="lazy"></picture>
+        <div>
+          <h3>REGADERA DEL PENTAGONO</h3>
+          <p>Regadera ergonómica con brazo alargado que ofrece comodidad y precisión al regar. Su mango curvado se adapta perfectamente a la mano, reduciendo el esfuerzo.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Producto: Macetero Mug -->
+    <div class="bloque">
+      <picture><img src="index.imagenes/macetero1.jpeg" alt="Macetero 1" loading="lazy"></picture>
+      <div class="info">
+        <picture><img src="index.imagenes/macetero_dibujo.png" alt="Macetero dibujo" loading="lazy"></picture>
+        <div>
+          <h3>MACETERO MUG</h3>
+          <p>Macetero y plato con forma de taza de té, disponible en varios tamaños según las necesidades.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Producto: Verdesfera -->
+    <div class="bloque">
+      <picture><img src="index.imagenes/verdesfera_dibujo.png" alt="Verdesfera dibujo" loading="lazy"></picture>
+      <div class="info">
+        <picture><img src="index.imagenes/verdesfera.jpg" alt="Verdesfera" loading="lazy"></picture>
+        <div>
+          <h3>VERDESFERA</h3>
+          <p>Macetero especial para Kokedamas, mantiene la humedad gracias a su depósito interior. Su forma circular facilita el riego y aporta un toque moderno.</p>
+        </div>
+      </div>
+    </div>
+
+    <!--Portalápices y Funda -->
+    <div class="bloque doble">
+
+      <!-- Portalápices -->
+      <div class="bloque portalapices">
+        <div class="info">
+          <h3>PORTALÁPICES XXL</h3>
+          <p>Portalápices de gran capacidad con varios compartimentos para organizar materiales por secciones.</p>
+        </div>
+        <picture><img src="index.imagenes/portalapices_foto.jpeg" alt="Foto portalápices" loading="lazy"></picture>
+      </div>
+    
+      <!-- Funda Chiquismart -->
+      <div class="bloque funda">
+        <div class="info">
+          <h3>FUNDA CHIQUISMART</h3>
+          <p>Funda diseñada específicamente para usar Apple Watch como un pequeño Smartphone.</p>
+        </div>
+        <picture><img src="index.imagenes/funda_foto.jpeg" alt="Funda foto" loading="lazy"></picture>
+      </div>
+    </div>
+    
+    <!-- Producto: Discolgador -->
+    <div class="bloque">
+      <div class="info">
+        <picture><img src="index.imagenes/discolgador.png" alt="Discolgador dibujo" loading="lazy"></picture>
+        <div>
+          <h3>DISCOLGADOR</h3>
+          <p>Portafrisbees que mezcla perchero y clip. Ideal para colgar tus frisbees en la mochila. Disponible en varios colores.</p>
+        </div>
+      </div>
+      <picture><img src="index.imagenes/discolgador_foto1.jpg" alt="Discolgador foto" loading="lazy"></picture>
+    </div>
+    <div class="bloque"></div>
+
+  </main>
+
+  <!-- Botón, Subir al inicio -->
+  <button id="arriba">
+    <span class="flecha">↑</span>
+    <span class="subir-texto">Subir</span>
+  </button>
+
+  <!-- Footer del sitio -->
+  <footer>
+    <p>© 2025</p>
+  </footer>
+
+</body>
+</html>

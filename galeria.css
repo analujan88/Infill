@@ -1,0 +1,349 @@
+/* Importa la fuente Inter desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+/* Reset general para asegurar consistencia entre navegadores */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* <estilos generales */
+body {
+  background-color: #fff; /* Fondo blanco */
+  color: #1D1D1B; /* Texto oscuro */
+  display: flex;
+  flex-direction: column;
+  font-family: 'Inter', sans-serif;
+  line-height: 1.5;
+  min-height: 100vh;
+  padding: 0 1rem;
+}
+
+/* Contenido principales */
+.bloque {
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  margin-bottom: 3.75em;
+  max-width: 100%;
+}
+
+/* Bloque discolgador */
+.bloque.discolgador {
+  align-items: center;
+  flex-direction: column;
+  gap: 1.5rem;
+  text-align: center;
+}
+
+/* Contenedor de imágenes dentro del bloque discolgador */
+.bloque.discolgador .imagenes {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.bloque.discolgador .imagenes img {
+  display: block;
+  height: auto;
+  max-width: 270px;
+  object-fit: contain;
+}
+
+/* Ajuste específico para la última imagen */
+.bloque.discolgador .imagenes img:last-child {
+  max-width: 300px;
+}
+
+/* Información de texto en el bloque discolgador */
+.bloque.discolgador .info {
+  align-items: center;
+  gap: 0.5rem;
+  max-width: 350px;
+  text-align: center;
+}
+
+/* Funda y portalápices */
+.bloque.funda,
+.bloque.portalapices {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  text-align: left;
+}
+
+/* Info dentro de funda y portalápices */
+.bloque.funda .info,
+.bloque.portalapices .info {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+  max-width: 100%;
+  text-align: left;
+}
+
+.bloque.funda .info h3,
+.bloque.portalapices .info h3 {
+  font-size: 1.17rem;
+  margin-bottom: 0.2rem;
+}
+
+.bloque.funda .info p,
+.bloque.portalapices .info p {
+  font-size: 1.17rem;
+  line-height: 1.4;
+  max-width: 280px;
+  word-wrap: break-word;
+}
+
+/* Espaciado adicional en bloques específicos */
+.bloque.maceta {
+  margin-bottom: 5em;
+}
+
+.bloque.pistachera {
+  align-items: flex-end;
+  margin-bottom: 5em;
+}
+
+/* Imágenes en bloque pistachera */
+.bloque.pistachera .imagenes {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 1rem;
+}
+
+.bloque.pistachera .imagenes img {
+  width: 270px;
+}
+
+/* Texto de pistachera */
+.bloque.pistachera .info {
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding-bottom: 0.625em;
+}
+
+/* Márgenes en otros bloques */
+.bloque.regadera {
+  margin-bottom: 5.625em;
+}
+
+.bloque.verdesfera {
+  margin-bottom: 5em;
+}
+
+/* Estilo general de las secciones de información */
+.bloque .info {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  justify-content: center;
+  max-width: 350px;
+  text-align: left;
+}
+
+.bloque .info h3 {
+  font-size: 1.17rem;
+  margin-bottom: 0.3rem;
+}
+
+.bloque .info p {
+  font-size: 1.17rem;
+}
+
+/* Ajustes globales de imágenes */
+.bloque img {
+  display: block;
+  height: auto;
+  max-width: 270px;
+  object-fit: contain;
+  width: 100%;
+}
+
+/* Bloques con doble estructura */
+.bloque.doble {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4rem;
+  justify-content: center;
+  margin-bottom: -1.25em;
+}
+
+/* Footer*/
+footer {
+  border-top: 1px solid #CDDBCC;
+  color: #1D1D1B;
+  font-size: 1.17rem;
+  padding: 2rem 0;
+  text-align: center;
+}
+
+/* Galeria*/
+.galeria {
+  align-items: center;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  margin: auto;
+  max-width: 1200px;
+  padding: 3rem 1rem;
+}
+
+/* Imagen específica: regadera */
+.img[src*="regadera_dibujo.png"] {
+  display: block;
+  height: auto;
+  max-width: 270px;
+  object-fit: contain;
+  width: 100%;
+}
+
+/* Logo inicial */
+.inicial-logo {
+  display: block;
+  height: 200px;
+  margin-bottom: 1.25em;
+  width: auto;
+}
+
+/* Introducción */
+.intro {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.intro-texto {
+  margin-bottom: 100px;
+  margin-top: 1.25em;
+}
+
+.intro-texto h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/* Navegación*/
+.logo {
+  height: 5em;
+}
+
+/* Lista de enlaces de navegación */
+.nav-links {
+  display: flex;
+  gap: 1.875em;
+  list-style: none;
+}
+
+/* Enlaces del menú */
+.nav-links li a {
+  color: #1D1D1B;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  padding-bottom: 3px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+/* Hover */
+.nav-links li a.active,
+.nav-links li a:hover {
+  color: #2A7725;
+}
+
+/* Barra de navegación */
+.navbar {
+  align-items: center;
+  background-color: #fff;
+  border-bottom: 2px solid #CDDBCC;
+  display: flex;
+  justify-content: space-between;
+  padding: 0.625em 5%;
+}
+
+/*Botón subir arriba */
+#arriba { 
+  position: fixed;
+  bottom: 1.875em;
+  left: 1.25em;
+  transform: none;
+  background-color: #D6E3D3;
+  color: #1D1D1B;
+  font-weight: 600;
+  font-size: 1.5em;
+  border: none;
+  border-radius: 50%;
+  width: 2.5em;
+  height: 2.5em;
+  text-align: center;
+  line-height: 30px;
+  cursor: pointer;
+  display: none;
+  z-index: 5;
+  transition: opacity 0.3s ease;
+  padding: 0;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#arriba span {
+  display: block;
+  font-size: 0.75em;
+  font-weight: 400;
+  margin-top: -0.25em;
+}
+
+/* Media queries, responsive */
+@media screen and (max-width: 1024px) {
+  .presentacion, .creador {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .descripcion, .texto-creador {
+    max-width: 90%;
+    text-align: left;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .nav-links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1em;
+  }
+
+  .foto-creador {
+    max-width: 90%;
+  }
+
+  .fondo-decorativo {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .logo {
+    height: 3.75em;
+  }
+
+  .descripcion h2, .texto-creador h2 {
+    font-size: 1.6rem;
+  }
+}
+

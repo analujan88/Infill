@@ -1,0 +1,126 @@
+/* Estilo general */
+body {
+  background-color: #fff; /* Fondo blanco limpio */
+  color: #1D1D1B; /* Texto oscuro para contraste */
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header */
+header {
+  background-color: #fff;
+  border-bottom: 2px solid #CDDBCC; /* Línea inferior sutil */
+  padding: 0.625em 1.875em;
+}
+
+/* Contenedor flexible para logo y navegación */
+.header-container {
+  display: flex;
+  flex-wrap: wrap; /* Evita que se desborde en pantallas pequeñas */
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo principal */
+.logo {
+  height: 5em;
+}
+
+/* Navegación */
+.nav-links {
+  display: flex;
+  gap: 1.875em;
+}
+
+/* Enlaces del menú */
+.nav-links a {
+  color: #1D1D1B;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease; /* Transición suave en hover */
+}
+
+/* Hover y estado activo en los enlaces clicables */
+.nav-links a:hover,
+.nav-links a.active {
+  color: #2A7725; /* Verde destacado */
+}
+
+main {
+  padding: 3.75em 1.25em; /* Espaciado interno */
+  text-align: center;
+}
+
+/* Imagen principal (centro de la página) */
+.logo-central {
+  height: 200px;
+  margin-bottom: 1.25em;
+}
+
+/* Nombre o título principal */
+.nombre {
+  font-weight: 600;
+  margin-bottom: 2.5em;
+}
+
+/* Contenedor para redes sociales y datos de contacto */
+.links-sociales,
+.contacto-info {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2.5em;
+  margin-bottom: 1.25em;
+}
+
+/* Enlaces dentro de las secciones sociales o contacto */
+.links-sociales a,
+.contacto-info a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #1D1D1B;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+/* Iconos acompañando los textos */
+.icono {
+  font-size: 1.125em;
+}
+
+/* Media query, responsive */
+@media screen and (max-width: 768px) {
+  /* Ajustes para pantallas medianas */
+  .header-container {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .logo {
+    height: 5em;
+    margin-top: 2.5em;
+    align-self: flex-start; /* Evita que el logo se desplace con el menú */
+  }
+
+  .nav-links {
+    flex-direction: column; /* Menú vertical en móviles */
+    align-items: flex-end; /* Alineado a la derecha */
+    width: auto;
+    gap: 1em;
+  }
+
+  .nav-links a {
+    padding: 5px 0;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  /* Ajustes para pantallas pequeñas */
+  .logo-central {
+    height: 150px; /* Reduce tamaño del logo central */
+  }
+}

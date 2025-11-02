@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Configuración básica del documento -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto | Infill</title>
+
+  <!-- Iconos de Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Enlace al archivo CSS específico de esta página -->
+  <link rel="stylesheet" href="contacto.css" />
+
+  <!-- Preconexión para cargar fuentes más rápido -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Fuente principal del sitio -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- SEO -->
+  <meta name="keywords" content="información, Contacto, Infill">
+  <meta name="description" content="Infill ofrece servicios de impresión 3D personalizados en materiales de calidad. Creamos piezas únicas y prácticas.">
+  <meta name="robots" content="contacto, follow">
+    <style>
+    /* --- Animación del logo al cargar --- */
+    @keyframes girarLogo {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(720deg); }
+    }
+
+    .logo {
+      animation: girarLogo 1s ease-in-out;
+      animation-fill-mode: forwards; /* mantiene el estado final */
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Encabezado con logo y navegación -->
+  <header>
+    <div class="header-container">
+      <!-- Logo principal -->
+      <picture>
+        <img src="index.imagenes/infill.png" alt="Logo Infill" class="logo" loading="lazy" />
+      </picture>
+
+      <!-- Menú de navegación -->
+      <nav class="nav-links">
+        <a href="index.html" title="Volver a la página de inicio">Inicio</a>
+        <a href="galeria.html" title="Ver la galería de productos y proyectos 3D">Galería</a>
+        <a href="servicios.html" title="Explorar los servicios de impresión 3D disponibles">Servicios</a>
+        <a href="contacto.html" class="active">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Imagen -->
+    <picture>
+      <img src="index.imagenes/doble_i.png" alt="Logo doble I" class="logo-central" loading="lazy">
+    </picture>
+
+    <!-- Nombre del creador y marca -->
+    <h1 class="nombre">Fernando Luján Martínez | Infill</h1>
+
+    <!-- Enlaces a redes y plataformas -->
+    <div class="links-sociales">
+      <!-- Instagram -->
+      <a href="https://www.instagram.com/infill.rocks/?hl=es" 
+         target="_blank" 
+         rel="noopener noreferrer" 
+         title="Visita nuestro pefil de instagram">
+         Infill.rocks
+      </a>
+
+      <!-- Etsy -->
+      <a href="https://www.etsy.com/shop/Infill3Design?ref=reviews_header_shopname&listing_id=1869625934#items" 
+         target="_blank" 
+         title="Visita nuestra tienda en Etsy">
+         Etsy
+      </a>
+
+      <!-- Fiverr -->
+      <a href="https://es.fiverr.com/fernandolujanm" 
+         target="_blank" 
+         title="También estamos en Fiver">
+         Fiver
+      </a>
+    </div>
+
+    <!-- Información de contacto directa -->
+    <div class="contacto-info">
+      <h2>Contacto</h2>
+
+      <!-- Correo electrónico -->
+      <a href="mailto:8flm95@gmail.com">
+        <span class="icono">✉️</span> 8flm95@gmail.com
+      </a>
+
+      <!-- Teléfono -->
+      <a href="tel:+34647493383">
+        <span class="icono">📞</span> +34 647 49 33 83
+      </a>
+    </div>
+  </main>
+
+</body>
+</html>

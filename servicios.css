@@ -1,0 +1,294 @@
+/* Estilo General*/
+body {
+  background-color: #1D1D1B; /* Fondo oscuro principal */
+  color: #D6E3D3; /* Texto en tono claro */
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h2 {
+  color: #D6E3D3;
+  margin-top: 2.5em;
+  text-align: center;
+}
+
+h3,
+h4 {
+  color: #D6E3D3;
+}
+
+p,
+li,
+label {
+  color: #D6E3D3;
+}
+
+/*Header */
+header {
+  background-color: #1D1D1B;
+  border-bottom: 2px solid #CDDBCC; /* Línea separadora */
+  padding: 0.625em 1.875em;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Logo izquierda / menú derecha */
+}
+
+.logo {
+  height: 4.685em;
+}
+
+/*Navegación */
+.nav-links {
+  display: flex;
+  gap: 1.875em; /* Espaciado entre links */
+}
+
+.nav-links a {
+  color: #D6E3D3;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+/* Hover en elementos clicables */
+.nav-links a:hover,
+.nav-links a.active {
+  color: #2A7725;
+}
+
+main {
+  padding: 2.5em 1.25em;
+}
+
+.logo-central {
+  display: block;
+  height: 200px;
+  margin: 0 auto;
+  margin-bottom: 2.5em;
+}
+
+/* Sección servivios */
+.servicios {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.servicio-bloques {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2.5em;
+  margin-top: 2.5em;
+}
+
+.servicio {
+  flex: 1 1 45%; /* Dos columnas flexibles */
+}
+
+.subservicio {
+  margin-top: 1.25em;
+}
+
+ul {
+  padding-left: 1.25em;
+}
+
+/*Formukario presupuesto */
+.presupuesto {
+  margin-top: 3.75em;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25em;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Select personalizado */
+.select-container select {
+  background-color: #1D1D1B;
+  border: 1px solid #D6E3D3;
+  border-radius: 0.625em;
+  color: #D6E3D3;
+  padding: 0.625em;
+  width: 100%;
+}
+
+/* Textarea con padding corregido */
+.textarea-container textarea {
+  background-color: #1D1D1B;
+  border: 1px solid #D6E3D3;
+  border-radius: 0.625em;
+  color: #D6E3D3;
+  padding: 0.625em;
+  width: calc(100% - 20px);
+}
+
+/* Subida de archivos */
+.upload-container {
+  text-align: center;
+}
+
+.upload-box {
+  border: 1px solid #D6E3D3;
+  border-radius: 0.625em;
+  margin-top: 0.625em;
+  padding: 1.25em;
+}
+
+.upload-icon {
+  font-size: 1.875em;
+}
+
+.custom-file-upload {
+  cursor: pointer;
+}
+
+/* Botón enviar */
+.boton-enviar {
+  background-color: #D6E3D3;
+  border: none;
+  border-radius: 0.625em;
+  color: #1D1D1B;
+  cursor: pointer;
+  font-weight: 600;
+  padding: 0.625em 1.25em;
+  transition: background 0.3s ease;
+}
+
+.boton-enviar:hover {
+  background-color: #2A7725;
+  color: #fff;
+}
+
+/* Footer */
+footer {
+  color: #D6E3D3;
+  padding: 1.25em;
+  text-align: center;
+}
+
+/* Formulario de contacto */
+#contact-form {
+  background-color: transparent;
+  border: 1px solid #D6E3D3;
+  border-radius: 0.625em;
+  color: #D6E3D3;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25em;
+  margin: 3.75em auto;
+  max-width: 600px;
+  padding: 1.875em;
+}
+
+#contact-form label {
+  font-weight: 600;
+  color: #D6E3D3;
+}
+
+#contact-form input,
+#contact-form textarea {
+  background-color: #1D1D1B;
+  border: 1px solid #D6E3D3;
+  border-radius: 0.625em;
+  color: #D6E3D3;
+  padding: 0.625em;
+  width: 100%;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Botón del formulario */
+#contact-form button {
+  background-color: #D6E3D3;
+  border: none;
+  border-radius: 0.625em;
+  color: #1D1D1B;
+  cursor: pointer;
+  font-weight: 600;
+  padding: 0.625em 1.25em;
+  transition: background 0.3s ease;
+}
+
+#contact-form button:hover {
+  background-color: #2A7725;
+  color: #fff;
+}
+
+/* Mensajes de error */
+#error-messages {
+  color: #ff4c4c;
+  font-size: 1em;
+  font-weight: 500;
+}
+
+/* Botón subir arriba*/
+#arriba { 
+  position: fixed;
+  bottom: 1.875em;
+  left: 1.25em;
+  transform: none;
+  background-color: #D6E3D3;
+  color: #1D1D1B;
+  font-weight: 600;
+  font-size: 1.5em;
+  border: none;
+  border-radius: 50%;
+  width: 2.5em;
+  height: 2.5em;
+  text-align: center;
+  line-height: 30px;
+  cursor: pointer;
+  display: none;
+  z-index: 5;
+  transition: opacity 0.3s ease;
+  padding: 0;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#arriba span {
+  display: block;
+  font-size: 0.75em;
+  font-weight: 400;
+  margin-top: -0.25em;
+}
+
+/* Media query, responsive */
+@media screen and (max-width: 768px) {
+  .header-container {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .logo {
+    height: 5em;
+    margin-top: -5px; 
+  }
+
+  .nav-links {
+    flex-direction: column;
+    align-items: flex-end; /* Menú a la derecha */
+    width: auto;
+    gap: 1em;
+  }
+
+  .nav-links a {
+    padding: 5px 0;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .logo-central {
+    height: 150px;
+  }
+}
+

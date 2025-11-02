@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Infill - Inicio</title>
+  <link rel="stylesheet" href="index.css" />
+  <!-- Enlace al JS externo -->
+  <script src="Programacion.js" defer></script>
+  <!-- SEO -->
+  <meta name="keywords" content="impresión 3D, sostenibilidad, diseño 3D, modelado, prototipos, Infill">
+  <meta name="description" content="Infill ofrece servicios de impresión 3D personalizados en materiales de calidad. Creamos piezas únicas y prácticas.">
+  <meta name="author" content="Ana Luján">
+  <meta name="robots" content="index, follow">
+
+  <style>
+    /* --- Animación del logo al cargar --- */
+    @keyframes girarLogo {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(720deg); }
+    }
+
+    .logo {
+      animation: girarLogo 1s ease-in-out;
+      animation-fill-mode: forwards; /* mantiene el estado final */
+    }
+  </style>
+</head>
+<body>
+  <!-- Header con el menú principal -->
+  <header class="navbar">
+    <div class="logo-titulo">
+      <picture>
+        <img src="index.imagenes/infill2.png" alt="Logo" class="logo" loading="lazy"/>
+      </picture>
+      <h1 class="titulo-sitio">Infill</h1>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Inicio</a></li>
+        <li><a href="galeria.html" title="Ver la galería de productos y proyectos 3D">Galería</a></li>
+        <li><a href="servicios.html" title="Explorar los servicios de impresión 3D disponibles">Servicios</a></li>
+        <li><a href="contacto.html" title="Ir a la página de contacto para realizar consultas o presupuestos">Contacto</a></li>
+      </ul>       
+    </nav>
+  </header>
+
+  <main>
+    <!-- Sección de presentación del sitio -->
+    <section class="presentacion">
+      <picture>
+        <img src="index.imagenes/logo_completo.png" alt="Logo Infill grande" class="infill-logo" loading="lazy"/>
+      </picture>
+      <div class="descripcion">
+        <header class="index">
+          <h1>Bienvenido a Infill</h1>
+        </header>
+        <p>
+          En Infill combinamos diseño, tecnología y pasión por la impresión 3D. Detrás del proyecto estoy yo, un ingeniero informático fascinado por las posibilidades que ofrece esta tecnología. Empecé explorando la impresión 3D por curiosidad, y hoy se ha convertido en el motor de esta marca.
+        </p>
+        <p>
+          Diseño y fabrico piezas funcionales y estéticas, con especial atención a productos para jardinería y deportes. Entre ellos, destaca nuestra recadera poliedro y un clip para frisbees que permite llevarlos cómodamente enganchados a la mochila. Todos los diseños son originales y producidos con impresoras 3D de alta calidad, como la Bambu Lab P1S.
+        </p>
+        <p>
+          Mi principal mercado está en EE.UU., pero también busco expandirme en Europa para reducir tiempos y costes de envío. Cada producto se imprime con mimo, utilizando un estilo visual que refleja la identidad de Infill: una "I" con relleno gyroid, en tonos verde oscuro y beige.
+        </p>
+        <p>
+          Gracias por visitar Infill. Si valoras el diseño inteligente y la fabricación local en 3D, estás en el lugar adecuado.
+        </p>
+      </div>
+    </section>
+
+    <!-- Sección del creador -->
+    <section class="creador">
+      <picture>
+        <img src="index.imagenes/Fer.jpeg" alt="Foto de Fernando" class="foto-creador" loading="lazy"/>
+      </picture>
+      <div class="texto-creador">
+        <h2>Creador</h2>
+        <p>
+          En cuanto a mí, mi nombre es Fernando, un entusiasta experimentado en el modelado CAD e impresión 3D. Mi pasión es convertir ideas en realidades tangibles. Soy un hábil diseñador, especializado en crear modelos precisos y atractivos adaptados a las especificaciones únicas. Desde la conceptualización hasta la realización. Mis habilidades más destacadas son el uso de Autodesk Fusion 3D, modelador 3D e impresión 3D.
+        </p>
+      </div>
+      <picture>
+        <img src="index.imagenes/infill2.png" alt="Diseño decorativo Infill" class="fondo-decorativo" loading="lazy"/>
+      </picture>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025</p>
+  </footer>
+
+  <!-- Botón de subir -->
+  <button id="arriba">
+    <span class="flecha">↑</span>
+    <span class="subir-texto">Subir</span>
+  </button>
+
+</body>
+</html>

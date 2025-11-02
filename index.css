@@ -1,0 +1,221 @@
+/* Fuente */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/*Estilos generales */
+body {
+  background-color: #111; /* Fondo oscuro */
+  color: #1D1D1B; /* Color de texto */
+  font-family: 'Inter', sans-serif; /* Fuente principal */
+  line-height: 1.6;
+  padding: 0;
+}
+
+/* Sección narvar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 0.125em solid #CDDBCC;
+  padding: 0.625em 5%;
+}
+
+.logo {
+  height: 75px; /* Tamaño del logo */
+}
+
+.logo-titulo {
+  display: flex;
+  align-items: center;
+  gap: 0.938em; /* espacio entre logo y título */
+}
+
+.titulo-sitio {
+  color: #CDDBCC;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: clamp(2.4rem, 1.5vw, 1.8rem);
+  margin: 0;
+}
+
+/* Links de navegación */
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: #CDDBCC;
+  font-weight: 600;
+  padding-bottom: 0.189em;
+  text-decoration: none;
+  transition: color 0.3s ease; /* transición suave al hover */
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+  color: #2A7725; /* color del hover */
+}
+
+/* Sección presenctación */
+.presentacion {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.5em;
+  justify-content: center;
+  margin: 3.75em auto;
+  max-width: 1300px;
+  padding: 0 5%;
+}
+
+.infill-logo {
+  align-self: flex-start;
+  flex-shrink: 0;
+  max-width: 300px;
+  width: 100%;
+}
+
+.descripcion {
+  max-width: 700px;
+}
+
+.descripcion h1 {
+  color: #CDDBCC;
+  font-size: 2rem;
+  margin-bottom: 0.938em;
+}
+
+.descripcion p {
+  color: #CDDBCC;
+  margin-bottom: 0.625em; /* corregido el separador decimal */
+}
+
+/* Sección creador*/
+.creador {
+  align-items: flex-start;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.5em;
+  margin: 5em auto;
+  max-width: 1300px;
+  padding: 0 5%;
+  position: relative;
+}
+
+.foto-creador {
+  flex-shrink: 0;
+  margin-bottom: 1.25em;
+  max-width: 280px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.texto-creador {
+  flex: 1;
+  min-width: 280px;
+}
+
+.texto-creador h2 {
+  color: #CDDBCC;
+  font-size: 2rem;
+  margin-bottom: 1em;
+}
+
+.texto-creador p {
+  color: #CDDBCC;
+}
+
+.fondo-decorativo {
+  align-self: center;
+  margin-top: -3.13em;
+  width: 12.5em;
+}
+
+/* Footer */
+footer {
+  border-top: 1px solid #444;
+  color: #777;
+  font-size: 0.9rem;
+  padding: 30px 10px;
+  text-align: center;
+}
+
+/* Botón subir arriba */
+#arriba { 
+  position: fixed;
+  bottom: 1.875em;
+  left: 1.25em;
+  transform: none;
+  background-color: #D6E3D3;
+  color: #1D1D1B;
+  font-weight: 600;
+  font-size: 1.5em;
+  border: none;
+  border-radius: 50%; /* círculo */
+  width: 2.5em;
+  height: 2.5em;
+  text-align: center;
+  line-height: 30px;
+  cursor: pointer;
+  display: none; /* empieza oculto */
+  z-index: 5;
+  transition: opacity 0.3s ease;
+  padding: 0;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#arriba span {
+  display: block;
+  font-size: 0.75em;
+  font-weight: 400;
+  margin-top: -0.25em;
+}
+
+/* Media queries, responsive */
+@media screen and (max-width: 1024px) {
+  .presentacion, .creador {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .descripcion, .texto-creador {
+    max-width: 90%;
+    text-align: left;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .nav-links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1em;
+  }
+
+  .foto-creador {
+    max-width: 90%;
+  }
+
+  .fondo-decorativo {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .logo {
+    height: 3.75em;
+  }
+
+  .descripcion h2, .texto-creador h2 {
+    font-size: 1.6rem;
+  }
+}
